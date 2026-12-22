@@ -29,3 +29,5 @@ sysinfo.txt
 *.aab
 *.unitypackage
 *.app
+.vs/Project_LEPO/CopilotIndices/17.14.1733.12456/CodeChunks.db
+/.vs
